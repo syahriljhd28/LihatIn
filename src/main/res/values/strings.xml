@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LihatIn</string>
+    <string name="fitur_objek">Deteksi Objek</string>
+    <string name="fitur_teks">Baca Teks</string>
+    <string name="fitur_warna">Deteksi Warna</string>
+    <string name="fitur_uang">Kenali Uang</string>
+    <string name="tap_untuk_scan">Ketuk dua kali untuk mulai scan</string>
+    <string name="geser_ganti_fitur">Geser kiri atau kanan untuk ganti fitur</string>
+    <string name="selamat_datang">Selamat datang di LihatIn. Geser layar untuk memilih fitur: Deteksi Objek, Baca Teks, Deteksi Warna, Kenali Uang, dan Riwayat Scan. Ketuk dua kali untuk mulai.</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_about">Tentang</string>
+    <string name="nav_navigasi">Navigasi</string>
+    <string name="dibuat_oleh">Dibuat oleh Syahril Jihad</string>
+    <string name="deskripsi_app">Aplikasi asisten visual berbasis AI untuk membantu tunanetra mengenali objek, teks, warna, dan uang di sekitar mereka.</string>
+    <string name="label_pengembang">Pengembang</string>
+    <string name="label_proyek">Mobile Programming 2026</string>
+    <string name="navigasi_suara">Navigasi Suara</string>
+    <string name="hint_navigasi">Sebutkan tujuan Anda untuk memulai navigasi jalan kaki</string>
+    <string name="tombol_bicara">Ketuk tombol di atas untuk bicara</string>
+    <string name="desc_logo">Logo LihatIn</string>
+</resources>

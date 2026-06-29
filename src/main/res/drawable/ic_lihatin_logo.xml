@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Background -->
+    <path
+        android:fillColor="#0D3A2D"
+        android:pathData="M100,0 L412,0 A100,100 0,0 1,512 100 L512,412 A100,100 0,0 1,412 512 L100,512 A100,100 0,0 1,0 412 L0,100 A100,100 0,0 1,100 0 z"/>
+
+    <!-- Corner Brackets (Mint) -->
+    <!-- Top Left -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M130,120 L180,120 L180,145 L155,145 L155,170 L130,170 Z" />
+    <!-- Top Right -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M382,120 L332,120 L332,145 L357,145 L357,170 L382,170 Z" />
+    <!-- Bottom Left -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M130,392 L180,392 L180,367 L155,367 L155,342 L130,342 Z" />
+    <!-- Bottom Right -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M382,392 L332,392 L332,367 L357,367 L357,342 L382,342 Z" />
+
+    <!-- Side Bars (Mint) -->
+    <!-- Left -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M40,220 L65,220 L65,292 L40,292 Z" /> <!-- Long outer -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M85,240 L105,240 L105,272 L85,272 Z" /> <!-- Short inner -->
+    <!-- Right -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M472,220 L447,220 L447,292 L472,292 Z" /> <!-- Long outer -->
+    <path
+        android:fillColor="#43E695"
+        android:pathData="M427,240 L407,240 L407,272 L427,272 Z" /> <!-- Short inner -->
+
+    <!-- Eye (Salmon) -->
+    <!-- Outer Oval -->
+    <path
+        android:fillColor="#F99D7C"
+        android:pathData="M256,180 C180,180 130,256 130,256 C130,256 180,332 256,332 C332,332 382,256 382,256 C382,256 332,180 256,180 Z" />
+    <!-- Mask to create ring -->
+    <path
+        android:fillColor="#0D3A2D"
+        android:pathData="M256,312 C206,312 165,256 165,256 C165,256 206,200 256,200 C306,200 347,256 347,256 C347,256 306,312 256,312 Z" />
+    <!-- Inner Pupil -->
+    <path
+        android:fillColor="#F99D7C"
+        android:pathData="M256,236 A20,20 0,1 1,256,276 A20,20 0,1 1,256,236" />
+
+</vector>
